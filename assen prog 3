@@ -1,0 +1,25 @@
+import math
+
+
+class Circle:
+    def __init__(self, radius: float):
+        if radius < 0:
+            raise ValueError("Radius cannot be negative.")
+        self.radius = radius
+
+    def area(self) -> float:
+        """Return the area of the circle."""
+        return math.pi * (self.radius ** 2)
+
+    def circumference(self) -> float:
+        """Return the circumference of the circle."""
+        return 2 * math.pi * self.radius
+
+
+if __name__ == "__main__":
+    r = float(input("Enter the radius of the circle: "))
+    circle = Circle(r)
+
+    print(f"Radius: {circle.radius}")
+    print(f"Area: {circle.area():.2f}")
+    print(f"Circumference: {circle.circumference():.2f}")
